@@ -1,0 +1,1 @@
+# Sum-up-27-November-s-world-news-in-one-image
